@@ -2,6 +2,7 @@
 #define SNAKE_H
 
 #include <utility>
+#include <SFML/Graphics.hpp>
 
 using namespace std;
 
@@ -16,6 +17,7 @@ public:
 private:
     unsigned now_x, now_y;
     unsigned map_size;
+    unsigned direction;
 };
 
 #endif
