@@ -17,6 +17,7 @@
 *.pdb
 *.ilk
 *.pch
+/snake
 
 # Local IDE settings
 /.vs/
