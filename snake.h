@@ -3,11 +3,10 @@
 
 #include <SFML/Graphics.hpp>
 #include <deque>
-
-class Map;
+#include "game_object.h"
 
 // 蛇：身體座標、移動方向、成長與自撞判斷
-class Snake
+class Snake : public GameObject
 {
 public:
     Snake(int x = 0, int y = 0, int length = 3);
@@ -28,7 +27,7 @@ public:
     bool hits_self() const;
     bool occupies(sf::Vector2i pos) const;
 
-    void draw(sf::RenderWindow &window, const Map &map) const;
+    void draw(sf::RenderWindow &window, const Map &map) const override;
 
 private:
     std::deque<sf::Vector2i> body; // body.front() 是頭

@@ -3,12 +3,12 @@
 
 #include <SFML/Graphics.hpp>
 #include <random>
+#include "game_object.h"
 
-class Map;
 class Snake;
 
 // 蘋果：位置與隨機重生（不會生在蛇身上）
-class Apple
+class Apple : public GameObject
 {
 public:
     Apple();
@@ -18,7 +18,7 @@ public:
     // 在地圖空格隨機重生；地圖已滿時回傳 false
     bool respawn(const Map &map, const Snake &snake);
 
-    void draw(sf::RenderWindow &window, const Map &map) const;
+    void draw(sf::RenderWindow &window, const Map &map) const override;
 
 private:
     sf::Vector2i position;

@@ -29,6 +29,6 @@ void Apple::draw(sf::RenderWindow &window, const Map &map) const
     const float r = cs / 2.f - 3.f;
     sf::CircleShape shape(r);
     shape.setFillColor(sf::Color(220, 60, 60));
-    shape.setPosition({static_cast<float>(position.x) * cs + 3.f, static_cast<float>(position.y) * cs + 3.f});
+    shape.setPosition(to_pixel(position, map, 3.f));
     window.draw(shape);
 }

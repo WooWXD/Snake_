@@ -59,7 +59,7 @@ void Snake::draw(sf::RenderWindow &window, const Map &map) const
     for (std::size_t i = 0; i < body.size(); ++i)
     {
         seg.setFillColor(i == 0 ? sf::Color(120, 230, 120) : sf::Color(60, 180, 75));
-        seg.setPosition({static_cast<float>(body[i].x) * cs + 1.f, static_cast<float>(body[i].y) * cs + 1.f});
+        seg.setPosition(to_pixel(body[i], map, 1.f));
         window.draw(seg);
     }
 }

@@ -20,5 +20,5 @@ if(NOT SFML_FOUND)
     FetchContent_MakeAvailable(SFML)
 endif()
 
-add_executable(snake main.cpp snake.cpp apple.cpp map.cpp)
+add_executable(snake main.cpp game.cpp difficulty.cpp snake.cpp apple.cpp map.cpp)
 target_link_libraries(snake PRIVATE SFML::Graphics SFML::Window SFML::System)
